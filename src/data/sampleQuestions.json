@@ -1,0 +1,58 @@
+{
+  "questions": [
+    {
+      "id": "level-001",
+      "level": 1,
+      "originalSentence": "The cute cat jumps over the box.",
+      "targetWords": ["jumps", "cute"],
+      "shuffledBlocks": ["cat", "cute", "The", "box.", "the", "over", "jumps"],
+      "correctOrder": ["The", "cute", "cat", "jumps", "over", "the", "box."],
+      "hints": {
+        "grammar": "這是一個簡單現在式句子，主詞+形容詞+動詞+介系詞片語",
+        "meaning": "這隻可愛的貓跳過了箱子"
+      },
+      "metadata": {
+        "category": "現在式",
+        "difficulty": "easy",
+        "estimatedTime": 45,
+        "tags": ["動物", "動詞", "形容詞"]
+      }
+    },
+    {
+      "id": "level-002", 
+      "level": 1,
+      "originalSentence": "She is reading a book quietly.",
+      "targetWords": ["reading", "quietly"],
+      "shuffledBlocks": ["She", "book", "is", "quietly", "reading", "a"],
+      "correctOrder": ["She", "is", "reading", "a", "book", "quietly"],
+      "hints": {
+        "grammar": "現在進行式：主詞 + be動詞 + 動詞ing + 受詞 + 副詞",
+        "meaning": "她正在安靜地讀書"
+      },
+      "metadata": {
+        "category": "現在進行式",
+        "difficulty": "medium", 
+        "estimatedTime": 60,
+        "tags": ["閱讀", "副詞", "進行式"]
+      }
+    },
+    {
+      "id": "level-003",
+      "level": 2,
+      "originalSentence": "The students have finished their homework successfully.",
+      "targetWords": ["finished", "successfully"],
+      "shuffledBlocks": ["students", "The", "have", "homework", "their", "successfully", "finished"],
+      "correctOrder": ["The", "students", "have", "finished", "their", "homework", "successfully"],
+      "hints": {
+        "grammar": "現在完成式：主詞 + have/has + 過去分詞 + 受詞 + 副詞",
+        "meaning": "學生們已經成功完成了他們的作業"
+      },
+      "metadata": {
+        "category": "現在完成式",
+        "difficulty": "hard",
+        "estimatedTime": 90,
+        "tags": ["學習", "完成式", "副詞"]
+      }
+    }
+  ]
+}
